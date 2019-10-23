@@ -1,5 +1,5 @@
 Welcome to the node-red-contrib-ampio wiki!
 
-## Rodmaps:
+## Roadmaps:
 * [English](https://github.com/ampiosmarthome/node-red-contrib-ampio/wiki/Roadmaps-for-next-versions)
 * [Polski](https://github.com/ampiosmarthome/node-red-contrib-ampio/wiki/Prognoza-rozwoju)
